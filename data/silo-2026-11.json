@@ -1,0 +1,115 @@
+{
+  "month": "2026-11",
+  "final": true,
+  "generatedAt": "2026-12-01T23:03:59.4897229Z",
+  "block": {
+    "id": "silo-ropp",
+    "status": "ok",
+    "pulledAt": "2026-12-01T23:02:25.6893546Z",
+    "title": "SILO / ROPP - 2026-11",
+    "tables": [
+      {
+        "subtitle": "",
+        "columns": [
+          "Technician",
+          "Calls",
+          "TGLs",
+          "Conversion"
+        ],
+        "rows": [
+          [
+            "Noah Weng",
+            25,
+            0,
+            "0.0%"
+          ],
+          [
+            "Joe Mendoza",
+            38,
+            0,
+            "0.0%"
+          ],
+          [
+            "Benjamin Wyllie",
+            44,
+            0,
+            "0.0%"
+          ],
+          [
+            "Nikko April",
+            29,
+            0,
+            "0.0%"
+          ],
+          [
+            "Andrew Trujillo",
+            33,
+            0,
+            "0.0%"
+          ],
+          [
+            "Dustin Romine",
+            0,
+            0,
+            "-"
+          ],
+          [
+            "Juan Tlatenchi",
+            34,
+            0,
+            "0.0%"
+          ],
+          [
+            "Brandon Moreno",
+            54,
+            0,
+            "0.0%"
+          ],
+          [
+            "Francisco Valencia",
+            0,
+            0,
+            "-"
+          ],
+          [
+            "Mario Castro",
+            29,
+            0,
+            "0.0%"
+          ],
+          [
+            "Cole Pantol",
+            42,
+            0,
+            "0.0%"
+          ],
+          [
+            "Nathan Colquitt",
+            0,
+            0,
+            "-"
+          ],
+          [
+            "Robert Silinzy",
+            36,
+            0,
+            "0.0%"
+          ],
+          [
+            "Alex Yakovchuk",
+            0,
+            0,
+            "-"
+          ]
+        ],
+        "footer": "SILO TOTAL   Calls 364   TGLs 0   Conversion 0.0%"
+      }
+    ],
+    "month": "2026-11",
+    "error": null,
+    "notes": [
+      "Calibrated to be correct against LIVE ServiceTitan - NOT calibrated to match the example dashboard's numbers.",
+      "Call = ROPP-tagged, HVAC Service/Maintenance, completed that month, new-opportunity, run by a roster tech. TGL = an Estimate-TGL job created that month, credited to the roster tech who generated the lead. Conversion = TGLs / calls."
+    ]
+  }
+}
