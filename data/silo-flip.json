@@ -1,28 +1,61 @@
 {
-  "todayGeneratedAt": "2026-12-20T23:30:53.0744001Z",
-  "final": false,
-  "generatedAt": "2026-12-20T20:11:38.9524673Z",
   "asOf": "2026-12-20",
   "block": {
-    "status": "ok",
-    "error": null,
-    "target": 60.0,
-    "title": "SILO flip rate (TGLs created / ROPP calls ran)",
     "periods": {
-      "ytd": {
-        "den": 7032,
-        "num": 3434,
-        "rate": 48.833902161547215
-      },
       "today": {
-        "den": 3,
         "num": 1,
-        "rate": 33.333333333333336
+        "den": 5,
+        "rate": 20.0
+      },
+      "ytd": {
+        "num": 3435,
+        "den": 7036,
+        "rate": 48.82035247299602
       },
       "mtd": {
-        "den": 284,
-        "num": 136,
-        "rate": 47.88732394366197
+        "num": 137,
+        "den": 288,
+        "rate": 47.56944444444444
+      }
+    },
+    "error": null,
+    "title": "SILO flip rate (TGLs created / ROPP calls ran)",
+    "diagnostics": {
+      "today": {
+        "distinctJobNumbers": 5,
+        "failedOpen": 0,
+        "rawDenominatorRows": 5,
+        "droppedNotCompletedNotTglSource": 0,
+        "unparsedDateRows": 6,
+        "droppedNotRopp": 0,
+        "outOfWindowRows": 0,
+        "rawNumeratorRows": 1,
+        "jobsPulled": 63910,
+        "droppedManagementRemoved": 0
+      },
+      "ytd": {
+        "distinctJobNumbers": 6969,
+        "failedOpen": 0,
+        "rawDenominatorRows": 7036,
+        "droppedNotCompletedNotTglSource": 0,
+        "unparsedDateRows": 10471,
+        "droppedNotRopp": 0,
+        "outOfWindowRows": 0,
+        "rawNumeratorRows": 3435,
+        "jobsPulled": 63910,
+        "droppedManagementRemoved": 0
+      },
+      "mtd": {
+        "distinctJobNumbers": 288,
+        "failedOpen": 0,
+        "rawDenominatorRows": 288,
+        "droppedNotCompletedNotTglSource": 0,
+        "unparsedDateRows": 425,
+        "droppedNotRopp": 0,
+        "outOfWindowRows": 0,
+        "rawNumeratorRows": 137,
+        "jobsPulled": 63910,
+        "droppedManagementRemoved": 0
       }
     },
     "notes": [
@@ -35,71 +68,38 @@
       "NOT FINAL / RETROACTIVE BY DESIGN: TGLs keep getting scheduled onto days already counted, so every figure here keeps settling upward after the fact. Nothing is ever frozen; each recompute replaces the whole figure."
     ],
     "id": "silo-flip",
+    "target": 60.0,
     "tables": [
       {
-        "subtitle": "Flip rate",
-        "columns": [
-          "Period",
-          "Flip Rate",
-          "TGLs / calls ran"
-        ],
-        "footer": "As of Dec 20, 2026 - partial and still settling (TGLs are scheduled retroactively).",
         "rows": [
           [
             "Today (Dec 20)",
-            "33.3%",
-            "1 / 3"
+            "20.0%",
+            "1 / 5"
           ],
           [
             "Month to date (Dec 1 - Dec 20)",
-            "47.9%",
-            "136 / 284"
+            "47.6%",
+            "137 / 288"
           ],
           [
             "Year to date (Jan 1 - Dec 20)",
             "48.8%",
-            "3434 / 7032"
+            "3435 / 7036"
           ]
+        ],
+        "subtitle": "Flip rate",
+        "footer": "As of Dec 20, 2026 - partial and still settling (TGLs are scheduled retroactively).",
+        "columns": [
+          "Period",
+          "Flip Rate",
+          "TGLs / calls ran"
         ]
       }
     ],
-    "diagnostics": {
-      "ytd": {
-        "distinctJobNumbers": 6959,
-        "droppedManagementRemoved": 0,
-        "droppedNotRopp": 0,
-        "outOfWindowRows": 0,
-        "unparsedDateRows": 10466,
-        "failedOpen": 0,
-        "jobsPulled": 63888,
-        "rawDenominatorRows": 7032,
-        "rawNumeratorRows": 3434,
-        "droppedNotCompletedNotTglSource": 0
-      },
-      "today": {
-        "rawNumeratorRows": 1,
-        "jobsPulled": 48,
-        "droppedManagementRemoved": 0,
-        "rawDenominatorRows": 3,
-        "distinctJobNumbers": 3,
-        "unparsedDateRows": 4,
-        "outOfWindowRows": 0,
-        "failedOpen": 0,
-        "droppedNotCompletedNotTglSource": 0,
-        "droppedNotRopp": 0
-      },
-      "mtd": {
-        "distinctJobNumbers": 284,
-        "droppedManagementRemoved": 0,
-        "droppedNotRopp": 0,
-        "outOfWindowRows": 0,
-        "unparsedDateRows": 420,
-        "failedOpen": 0,
-        "jobsPulled": 63888,
-        "rawDenominatorRows": 284,
-        "rawNumeratorRows": 136,
-        "droppedNotCompletedNotTglSource": 0
-      }
-    }
-  }
+    "status": "ok"
+  },
+  "final": false,
+  "todayGeneratedAt": "2026-12-21T02:43:02.4140084Z",
+  "generatedAt": "2026-12-21T02:43:02.4140084Z"
 }
