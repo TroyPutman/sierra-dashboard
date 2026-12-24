@@ -1,96 +1,8 @@
 {
-  "todayGeneratedAt": "2026-12-24T07:10:53.2241478Z",
-  "generatedAt": "2026-12-24T07:10:53.2241478Z",
-  "final": false,
-  "asOf": "2026-12-23",
+  "generatedAt": "2026-12-24T14:54:32.6337402Z",
+  "asOf": "2026-12-24",
+  "todayGeneratedAt": "2026-12-24T14:54:32.6337402Z",
   "block": {
-    "tables": [
-      {
-        "columns": [
-          "Period",
-          "Flip Rate",
-          "TGLs / calls ran"
-        ],
-        "rows": [
-          [
-            "Today (Dec 23)",
-            "50.0%",
-            "5 / 10"
-          ],
-          [
-            "Month to date (Dec 1 - Dec 23)",
-            "47.4%",
-            "155 / 327"
-          ],
-          [
-            "Year to date (Jan 1 - Dec 23)",
-            "48.8%",
-            "3453 / 7076"
-          ]
-        ],
-        "footer": "As of Dec 23, 2026 - partial and still settling (TGLs are scheduled retroactively).",
-        "subtitle": "Flip rate"
-      }
-    ],
-    "diagnostics": {
-      "today": {
-        "jobsPulled": 64473,
-        "rawNumeratorRows": 5,
-        "unparsedDateRows": 15,
-        "failedOpen": 0,
-        "rawDenominatorRows": 10,
-        "distinctJobNumbers": 10,
-        "droppedNotRopp": 0,
-        "droppedNotCompletedNotTglSource": 0,
-        "droppedManagementRemoved": 0,
-        "outOfWindowRows": 0
-      },
-      "mtd": {
-        "jobsPulled": 64473,
-        "rawNumeratorRows": 155,
-        "unparsedDateRows": 482,
-        "failedOpen": 0,
-        "rawDenominatorRows": 327,
-        "distinctJobNumbers": 327,
-        "droppedNotRopp": 0,
-        "droppedNotCompletedNotTglSource": 0,
-        "droppedManagementRemoved": 0,
-        "outOfWindowRows": 0
-      },
-      "ytd": {
-        "jobsPulled": 64473,
-        "rawNumeratorRows": 3453,
-        "unparsedDateRows": 10529,
-        "failedOpen": 0,
-        "rawDenominatorRows": 7076,
-        "distinctJobNumbers": 7002,
-        "droppedNotRopp": 0,
-        "droppedNotCompletedNotTglSource": 0,
-        "droppedManagementRemoved": 0,
-        "outOfWindowRows": 0
-      }
-    },
-    "title": "SILO flip rate (TGLs created / ROPP calls ran)",
-    "error": null,
-    "id": "silo-flip",
-    "periods": {
-      "today": {
-        "num": 5,
-        "rate": 50.0,
-        "den": 10
-      },
-      "mtd": {
-        "num": 155,
-        "rate": 47.400611620795104,
-        "den": 327
-      },
-      "ytd": {
-        "num": 3453,
-        "rate": 48.79875635952516,
-        "den": 7076
-      }
-    },
-    "status": "ok",
     "notes": [
       "Flip rate = TGLs created / ROPP calls ran, per period - the SILO manager's own definition. The counts behind each % are shown as \"TGLs / calls ran\". This REPLACED the older flip figure (turnovers that sold an estimate / total turnovers), which was a different measurement roughly 10 points lower.",
       "Rollups are COUNT-WEIGHTED: the period rate is total TGLs / total calls ran. Percentages are never averaged together (not per tech, not per day) - averaging percentages would weight a 3-call day the same as a 300-call day.",
@@ -100,6 +12,94 @@
       "The target each period is measured against is 60% and is read from config.json (siloFlip.targetRate) when the figure is built - it is deliberately NOT written into this code or into the dashboard page, so moving the goal is a one-number edit in config.json with no code change.",
       "NOT FINAL / RETROACTIVE BY DESIGN: TGLs keep getting scheduled onto days already counted, so every figure here keeps settling upward after the fact. Nothing is ever frozen; each recompute replaces the whole figure."
     ],
-    "target": 60.0
-  }
+    "id": "silo-flip",
+    "diagnostics": {
+      "today": {
+        "unparsedDateRows": 0,
+        "rawNumeratorRows": 0,
+        "jobsPulled": 64476,
+        "rawDenominatorRows": 0,
+        "droppedNotCompletedNotTglSource": 0,
+        "droppedNotRopp": 0,
+        "outOfWindowRows": 0,
+        "failedOpen": 0,
+        "distinctJobNumbers": 0,
+        "droppedManagementRemoved": 0
+      },
+      "mtd": {
+        "unparsedDateRows": 482,
+        "rawNumeratorRows": 155,
+        "jobsPulled": 64476,
+        "rawDenominatorRows": 327,
+        "droppedNotCompletedNotTglSource": 0,
+        "droppedNotRopp": 0,
+        "outOfWindowRows": 0,
+        "failedOpen": 0,
+        "distinctJobNumbers": 327,
+        "droppedManagementRemoved": 0
+      },
+      "ytd": {
+        "unparsedDateRows": 10529,
+        "rawNumeratorRows": 3453,
+        "jobsPulled": 64476,
+        "rawDenominatorRows": 7076,
+        "droppedNotCompletedNotTglSource": 0,
+        "droppedNotRopp": 0,
+        "outOfWindowRows": 0,
+        "failedOpen": 0,
+        "distinctJobNumbers": 7000,
+        "droppedManagementRemoved": 0
+      }
+    },
+    "target": 60.0,
+    "status": "ok",
+    "title": "SILO flip rate (TGLs created / ROPP calls ran)",
+    "periods": {
+      "today": {
+        "den": 0,
+        "num": 0,
+        "rate": null
+      },
+      "mtd": {
+        "den": 327,
+        "num": 155,
+        "rate": 47.400611620795104
+      },
+      "ytd": {
+        "den": 7076,
+        "num": 3453,
+        "rate": 48.79875635952516
+      }
+    },
+    "error": null,
+    "tables": [
+      {
+        "subtitle": "Flip rate",
+        "rows": [
+          [
+            "Today (Dec 24)",
+            "-",
+            "0 / 0"
+          ],
+          [
+            "Month to date (Dec 1 - Dec 24)",
+            "47.4%",
+            "155 / 327"
+          ],
+          [
+            "Year to date (Jan 1 - Dec 24)",
+            "48.8%",
+            "3453 / 7076"
+          ]
+        ],
+        "columns": [
+          "Period",
+          "Flip Rate",
+          "TGLs / calls ran"
+        ],
+        "footer": "As of Dec 24, 2026 - partial and still settling (TGLs are scheduled retroactively)."
+      }
+    ]
+  },
+  "final": false
 }
