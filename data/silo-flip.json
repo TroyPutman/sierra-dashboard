@@ -1,21 +1,33 @@
 {
-  "todayGeneratedAt": "2026-12-27T12:18:28.0147597Z",
   "block": {
+    "error": null,
     "target": 60.0,
+    "id": "silo-flip",
+    "periods": {
+      "ytd": {
+        "num": 3466,
+        "rate": 48.83065652296421,
+        "den": 7098
+      },
+      "mtd": {
+        "num": 168,
+        "rate": 48.137535816618914,
+        "den": 349
+      },
+      "today": {
+        "num": 1,
+        "rate": null,
+        "den": 0
+      }
+    },
     "tables": [
       {
-        "subtitle": "Flip rate",
-        "columns": [
-          "Period",
-          "Flip Rate",
-          "TGLs / calls ran"
-        ],
         "footer": "As of Dec 27, 2026 - partial and still settling (TGLs are scheduled retroactively).",
         "rows": [
           [
             "Today (Dec 27)",
             "-",
-            "0 / 0"
+            "1 / 0"
           ],
           [
             "Month to date (Dec 1 - Dec 27)",
@@ -27,10 +39,16 @@
             "48.8%",
             "3466 / 7098"
           ]
-        ]
+        ],
+        "columns": [
+          "Period",
+          "Flip Rate",
+          "TGLs / calls ran"
+        ],
+        "subtitle": "Flip rate"
       }
     ],
-    "error": null,
+    "title": "SILO flip rate (TGLs created / ROPP calls ran)",
     "notes": [
       "Flip rate = TGLs created / ROPP calls ran, per period - the SILO manager's own definition. The counts behind each % are shown as \"TGLs / calls ran\". This REPLACED the older flip figure (turnovers that sold an estimate / total turnovers), which was a different measurement roughly 10 points lower.",
       "Rollups are COUNT-WEIGHTED: the period rate is total TGLs / total calls ran. Percentages are never averaged together (not per tech, not per day) - averaging percentages would weight a 3-call day the same as a 300-call day.",
@@ -40,25 +58,6 @@
       "The target each period is measured against is 60% and is read from config.json (siloFlip.targetRate) when the figure is built - it is deliberately NOT written into this code or into the dashboard page, so moving the goal is a one-number edit in config.json with no code change.",
       "NOT FINAL / RETROACTIVE BY DESIGN: TGLs keep getting scheduled onto days already counted, so every figure here keeps settling upward after the fact. Nothing is ever frozen; each recompute replaces the whole figure."
     ],
-    "title": "SILO flip rate (TGLs created / ROPP calls ran)",
-    "periods": {
-      "ytd": {
-        "den": 7098,
-        "num": 3466,
-        "rate": 48.83065652296421
-      },
-      "today": {
-        "den": 0,
-        "num": 0,
-        "rate": null
-      },
-      "mtd": {
-        "den": 349,
-        "num": 168,
-        "rate": 48.137535816618914
-      }
-    },
-    "id": "silo-flip",
     "status": "ok",
     "diagnostics": {
       "ytd": {
@@ -73,18 +72,6 @@
         "droppedManagementRemoved": 0,
         "droppedNotCompletedNotTglSource": 0
       },
-      "today": {
-        "failedOpen": 0,
-        "outOfWindowRows": 0,
-        "rawNumeratorRows": 0,
-        "distinctJobNumbers": 0,
-        "droppedNotRopp": 0,
-        "unparsedDateRows": 0,
-        "jobsPulled": 64724,
-        "rawDenominatorRows": 0,
-        "droppedManagementRemoved": 0,
-        "droppedNotCompletedNotTglSource": 0
-      },
       "mtd": {
         "failedOpen": 0,
         "outOfWindowRows": 0,
@@ -96,10 +83,23 @@
         "rawDenominatorRows": 349,
         "droppedManagementRemoved": 0,
         "droppedNotCompletedNotTglSource": 0
+      },
+      "today": {
+        "failedOpen": 0,
+        "outOfWindowRows": 0,
+        "unparsedDateRows": 1,
+        "droppedNotRopp": 0,
+        "droppedNotCompletedNotTglSource": 0,
+        "jobsPulled": 14,
+        "distinctJobNumbers": 0,
+        "rawDenominatorRows": 0,
+        "droppedManagementRemoved": 0,
+        "rawNumeratorRows": 1
       }
     }
   },
-  "asOf": "2026-12-27",
+  "todayGeneratedAt": "2026-12-27T18:02:47.3563961Z",
   "final": false,
+  "asOf": "2026-12-27",
   "generatedAt": "2026-12-27T12:18:28.0147597Z"
 }
