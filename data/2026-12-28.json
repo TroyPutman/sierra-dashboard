@@ -1,0 +1,2117 @@
+{
+  "final": true,
+  "metrics": [
+    {
+      "error": null,
+      "status": "ok",
+      "title": "Call Count - new opportunities",
+      "notes": [
+        "Booked = calls SCHEDULED FOR the day. Completed = calls finished that day. Different jobs; not expected to match."
+      ],
+      "tables": [
+        {
+          "rows": [
+            [
+              "HVAC - Service",
+              22,
+              21
+            ],
+            [
+              "HVAC - Install - AOR",
+              12,
+              10
+            ],
+            [
+              "HVAC - Maintenance",
+              88,
+              83
+            ],
+            [
+              "HVAC - Sales (NR)",
+              12,
+              11
+            ],
+            [
+              "HVAC - Sales Costco (NR)",
+              1,
+              1
+            ],
+            [
+              "Plumbing - Service",
+              19,
+              19
+            ],
+            [
+              "Plumbing - Maintenance",
+              21,
+              20
+            ],
+            [
+              "Plumbing - Install",
+              13,
+              8
+            ],
+            [
+              "Plumbing - Drains",
+              3,
+              3
+            ]
+          ],
+          "subtitle": "",
+          "footer": "TOTAL   Booked 191    Completed 176",
+          "columns": [
+            "Business Unit",
+            "Booked",
+            "Completed"
+          ]
+        }
+      ],
+      "pulledAt": "2026-12-29T11:08:58.5315681Z",
+      "id": "call-counts"
+    },
+    {
+      "error": null,
+      "status": "ok",
+      "title": "Cancellations - cancel tray",
+      "notes": [
+        "Dated to the day the call was scheduled for service (the dispatch-board cancel tray), not the day someone pressed cancel. Detail: job type, when cancelled, reason, who.",
+        "One job = one cancellation, counted ONCE on the FIRST Pacific day it ever had a visit booked (a multi-day job cancelled mid-way shows on day 1 only, not later days). Counted whether that day's visit reads Canceled or Done - a job cancelled after its visit was marked Done still counts. A cancelled visit that was only RESCHEDULED does not count; only jobs that are genuinely cancelled do.",
+        "NOT FINAL - CAVEAT: this is the count AS OF THIS PULL. Cancellations recorded later still date back onto the day the work was scheduled for, so this number CAN STILL RISE. Do not read yesterday's count as final.",
+        "EXCLUDED as administrative cleanup, not lost work: 6 on this day (Duplicate entry x6). These are duplicate / data-entry records. Excluded reasons: Duplicate entry, Avoca Duplicate, History call clean up (legacy), Reschedule (legacy).",
+        "Not counted here: 1 cancelled job(s) that had a visit booked this day, but whose FIRST-EVER booked day was earlier - counted there instead (one job counts once, on its first booked day)."
+      ],
+      "tables": [
+        {
+          "rows": [
+            [
+              "HVAC - Service",
+              1
+            ],
+            [
+              "HVAC - Install - AOR",
+              2
+            ],
+            [
+              "HVAC - Maintenance",
+              7
+            ],
+            [
+              "HVAC - Sales (NR)",
+              2
+            ],
+            [
+              "HVAC - Sales Costco (NR)",
+              0
+            ],
+            [
+              "Plumbing - Service",
+              4
+            ],
+            [
+              "Plumbing - Maintenance",
+              6
+            ],
+            [
+              "Plumbing - Install",
+              0
+            ],
+            [
+              "Plumbing - Drains",
+              0
+            ]
+          ],
+          "subtitle": "By business unit",
+          "footer": "TOTAL   22",
+          "columns": [
+            "Business Unit",
+            "Canceled"
+          ]
+        },
+        {
+          "rows": [
+            [
+              "HVAC - Install - AOR",
+              "HVAC - Install Warranty",
+              "2026-12-28 08:00",
+              "2026-12-23 15:16",
+              "Problem fixed itself (CSR tried to save)",
+              "Warren Taylor"
+            ],
+            [
+              "Plumbing - Maintenance",
+              "Plumbing SAM Tanked Water Heater Service 1-5 Yrs",
+              "2026-12-28 08:00",
+              "2026-12-28 09:01",
+              "H/O can't today - Lead Follow up",
+              "Aileen Chavez"
+            ],
+            [
+              "HVAC - Maintenance",
+              "SAM Heating Service (2 System) 4-7 Yrs",
+              "2026-12-28 09:31",
+              "2026-12-28 09:32",
+              "H/O can't today - Lead Follow up",
+              "Aileen Chavez"
+            ],
+            [
+              "HVAC - Maintenance",
+              "SAM Heating Service (2 System) 4-7 Yrs",
+              "2026-12-28 09:56",
+              "2026-12-28 09:59",
+              "Problem fixed itself (CSR tried to save)",
+              "Jeremy Von Samson"
+            ],
+            [
+              "HVAC - Maintenance",
+              "SAM Heating Service (1 System) 1-3 Yrs",
+              "2026-12-28 10:00",
+              "2026-12-27 16:50",
+              "Will reschedule (follow-up set)",
+              "Shanelle Poti"
+            ],
+            [
+              "HVAC - Sales (NR)",
+              "HVAC Estimate (TGL)",
+              "2026-12-28 10:00",
+              "2026-12-28 10:24",
+              "Competitor arrived",
+              "Kirra Putman "
+            ],
+            [
+              "HVAC - Sales (NR)",
+              "HVAC Estimate (TGL)",
+              "2026-12-28 10:00",
+              "2026-12-28 05:47",
+              "Will reschedule (follow-up set)",
+              "Kendall Page"
+            ],
+            [
+              "Plumbing - Maintenance",
+              "Plumbing SAM Tanked Water Heater Service 1-5 Yrs",
+              "2026-12-28 10:12",
+              "2026-12-28 10:14",
+              "H/O can't today - Lead Follow up",
+              "James Douglas"
+            ],
+            [
+              "Plumbing - Maintenance",
+              "Plumbing SAM Tankless Water Heater Service 1-5 Yrs",
+              "2026-12-28 11:00",
+              "2026-12-28 09:53",
+              "H/O can't today - Lead Follow up",
+              "Ariana Burns"
+            ],
+            [
+              "Plumbing - Service",
+              "Plumbing Faucet Kitchen/Lav/Laundry Issue/Leak",
+              "2026-12-28 11:00",
+              "2026-12-27 19:28",
+              "Will reschedule (follow-up set)",
+              "Shanelle Poti"
+            ],
+            [
+              "Plumbing - Maintenance",
+              "Plumbing SAM Tanked Water Heater Service 6+ Yrs",
+              "2026-12-28 11:45",
+              "2026-12-28 11:46",
+              "3 attempts at contact, no response",
+              "Abigail Solano"
+            ],
+            [
+              "HVAC - Install - AOR",
+              "HVAC - Install Warranty",
+              "2026-12-28 12:00",
+              "2026-12-28 07:47",
+              "Problem fixed itself (CSR tried to save)",
+              "Greg Sabataso"
+            ],
+            [
+              "Plumbing - Maintenance",
+              "Plumbing SAM Tanked Water Heater Service 1-5 Yrs",
+              "2026-12-28 14:00",
+              "2026-12-26 01:29",
+              "H/O can't today - Lead Follow up",
+              "Kendall Page"
+            ],
+            [
+              "Plumbing - Maintenance",
+              "Plumbing SAM Tanked Water Heater Service 6+ Yrs",
+              "2026-12-28 14:15",
+              "2026-12-28 14:33",
+              "H/O can't today - Lead Follow up",
+              "Yailin Solano "
+            ],
+            [
+              "HVAC - Maintenance",
+              "SAM Heating Service (1 System) 1-3 Yrs",
+              "2026-12-28 14:36",
+              "2026-12-28 15:40",
+              "Will reschedule (follow-up set)",
+              "Yailin Solano "
+            ],
+            [
+              "Plumbing - Service",
+              "Plumbing Water Test/Treatment",
+              "2026-12-28 15:00",
+              "2026-12-28 10:32",
+              "H/O can't today - Lead Follow up",
+              "LaToya Dennis"
+            ],
+            [
+              "Plumbing - Service",
+              "Plumbing Toilet Issue/Leak",
+              "2026-12-28 15:54",
+              "2026-12-28 14:35",
+              "Decision-maker not available",
+              "Aileen Chavez"
+            ],
+            [
+              "HVAC - Maintenance",
+              "SAM Heating Service (1 System) 4-7 Yrs",
+              "2026-12-28 17:15",
+              "2026-12-28 17:17",
+              "H/O can't today - Lead Follow up",
+              "Abigail Solano"
+            ],
+            [
+              "HVAC - Service",
+              "Furnace Issue 4-7 yrs",
+              "2026-12-28 17:52",
+              "2026-12-28 18:12",
+              "Problem fixed itself (CSR tried to save)",
+              "Ashley Morales"
+            ],
+            [
+              "Plumbing - Service",
+              "Plumbing Leak Other/Unknown Origin",
+              "2026-12-28 18:00",
+              "2026-12-28 06:45",
+              "H/O can't today - Lead Follow up",
+              "Ariana Burns"
+            ],
+            [
+              "HVAC - Maintenance",
+              "SAM Heating Service (1 System) 4-7 Yrs",
+              "2026-12-28 19:26",
+              "2026-12-28 17:43",
+              "3 attempts at contact, no response",
+              "Abigail Solano"
+            ],
+            [
+              "HVAC - Maintenance",
+              "SAM Heating Service (2 System) 4-7 Yrs",
+              "2026-12-28 19:41",
+              "2026-12-28 10:30",
+              "Problem fixed itself (CSR tried to save)",
+              "Kayla Mergersen"
+            ]
+          ],
+          "subtitle": "Detail",
+          "footer": "",
+          "columns": [
+            "Business Unit",
+            "Job Type",
+            "Scheduled",
+            "Cancelled",
+            "Reason",
+            "By"
+          ]
+        }
+      ],
+      "pulledAt": "2026-12-29T11:08:59.9809154Z",
+      "id": "cancellations"
+    },
+    {
+      "error": null,
+      "status": "ok",
+      "title": "Calls per Tech - Service",
+      "notes": [
+        "Service units only. Techs = distinct PRIMARY technician per job (earliest-assigned active tech runs the call); helpers/ride-alongs on the same job do not add to the count. Single day only."
+      ],
+      "tables": [
+        {
+          "rows": [
+            [
+              "HVAC - Service",
+              21,
+              14,
+              "1.5"
+            ],
+            [
+              "Plumbing - Service",
+              19,
+              10,
+              "1.9"
+            ]
+          ],
+          "subtitle": "",
+          "footer": "",
+          "columns": [
+            "Business Unit",
+            "Completed Calls",
+            "Techs",
+            "Calls/Tech"
+          ]
+        }
+      ],
+      "pulledAt": "2026-12-29T11:09:06.4537376Z",
+      "id": "calls-per-tech"
+    },
+    {
+      "status": "ok",
+      "notes": [
+        "TOTAL overtime CLOCK HOURS - INCLUDES non-job time (Idle, Driving, Training), not just job time.",
+        "Grouped by tech payout unit. Payroll figure for the selected day."
+      ],
+      "warnings": [
+        {
+          "type": "workweek-in-progress",
+          "day": "2026-12-28",
+          "message": "Overtime workweek still in progress (started Fri 12/25) - totals will keep rising until the week closes."
+        },
+        {
+          "itemCount": 657,
+          "pct": 48.0,
+          "day": "2026-12-28",
+          "medianCount": 1382.5,
+          "ratio": 0.4752260397830018,
+          "type": "partial-day-payroll",
+          "message": "Payroll for Monday 12/28 looks incomplete - only 48% of a typical Monday. Overtime is likely understated."
+        }
+      ],
+      "tables": [
+        {
+          "rows": [
+            [
+              "(no overtime)",
+              0,
+              0,
+              0
+            ]
+          ],
+          "subtitle": "By activity",
+          "footer": "TOTAL   HVAC-Service 0    Plumbing-Service 0",
+          "columns": [
+            "Activity",
+            "HVAC-Service",
+            "Plumbing-Service",
+            "Total"
+          ]
+        },
+        {
+          "rows": [
+            [
+              "Overtime (all hours)",
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              "Overtime (on jobs only)",
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              "Overtime (non-job: idle/driving/training)",
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "subtitle": "All hours vs. job-only",
+          "footer": "",
+          "columns": [
+            "",
+            "HVAC-Service",
+            "Plumbing-Service",
+            "Total"
+          ]
+        }
+      ],
+      "pulledAt": "2026-12-29T11:09:09.2686147Z",
+      "title": "Overtime hours - Service, by activity",
+      "error": null,
+      "id": "overtime"
+    },
+    {
+      "status": "ok",
+      "notes": [
+        "Service units only (HVAC-Service, Plumbing-Service). Pairing: chronological Dispatched/Arrived events per job, LIFO-matched; Dispatch Canceled events are dropped. Times come from the dispatch/arrival events; TECH IDENTITY comes from the job's PRIMARY TECHNICIAN (same rule as Calls per Tech: earliest-assigned active appointment-assignment) - never the dispatch event's employeeId, which is the office dispatcher, not the technician.",
+        "On-time %: for each technician, look only at their FIRST call of the day (earliest dispatch). Denominator = techs whose first-call dispatch was before 8:30 AM Pacific. Numerator = of those, how many arrived before 8:30 AM Pacific.",
+        "Anomalies = a dispatch with no arrival, an arrival with no open dispatch to match, or a matched pair whose job has no resolvable primary technician - never silently dropped; counted above.",
+        "Anomaly detail: job 1084882388: 1 dispatch(es) with no matching arrival; job 1085553860: 1 dispatch(es) with no matching arrival; job 1085634466: 1 dispatch(es) with no matching arrival"
+      ],
+      "warnings": [],
+      "tables": [
+        {
+          "rows": [
+            [
+              "Average dispatch to arrival (minutes)",
+              "39.8"
+            ],
+            [
+              "Matched dispatch/arrival pairs",
+              48
+            ],
+            [
+              "Anomalies (unmatched dispatch/arrival, or unattributed to a primary tech)",
+              3
+            ],
+            [
+              "Techs dispatched before 8:30 (of all techs with a matched call)",
+              "6 of 25"
+            ],
+            [
+              "On-time % (first call, arrival also before 8:30)",
+              "50.0%"
+            ],
+            [
+              "On-time count",
+              "3 of 6"
+            ]
+          ],
+          "subtitle": "Summary",
+          "footer": "",
+          "columns": [
+            "Metric",
+            "Value"
+          ]
+        },
+        {
+          "rows": [
+            [
+              "JR Willis",
+              "07:17",
+              "08:28",
+              "yes",
+              "yes"
+            ],
+            [
+              "Josue Arciga",
+              "07:02",
+              "08:30",
+              "yes",
+              "no"
+            ],
+            [
+              "Mike (Jiangtao) Li",
+              "07:08",
+              "07:43",
+              "yes",
+              "yes"
+            ],
+            [
+              "Noah Weng",
+              "07:32",
+              "08:42",
+              "yes",
+              "no"
+            ],
+            [
+              "Cole Pantol",
+              "07:45",
+              "08:13",
+              "yes",
+              "yes"
+            ],
+            [
+              "Soren Maxwell",
+              "08:02",
+              "08:53",
+              "yes",
+              "no"
+            ],
+            [
+              "Juan Bernal",
+              "09:43",
+              "10:13",
+              "no",
+              "-"
+            ],
+            [
+              "Jaylen Olguin",
+              "09:51",
+              "10:14",
+              "no",
+              "-"
+            ],
+            [
+              "Pedro Manzanares",
+              "09:56",
+              "10:41",
+              "no",
+              "-"
+            ],
+            [
+              "Aaron Davis",
+              "10:12",
+              "10:47",
+              "no",
+              "-"
+            ],
+            [
+              "Luis Gallegos",
+              "10:58",
+              "11:32",
+              "no",
+              "-"
+            ],
+            [
+              "Chris Constancio",
+              "11:07",
+              "12:09",
+              "no",
+              "-"
+            ],
+            [
+              "Steven Chavarria",
+              "11:16",
+              "12:06",
+              "no",
+              "-"
+            ],
+            [
+              "Guillermo Hang",
+              "11:41",
+              "12:40",
+              "no",
+              "-"
+            ],
+            [
+              "Stanley Kim",
+              "12:17",
+              "12:42",
+              "no",
+              "-"
+            ],
+            [
+              "Joseph Byrd",
+              "12:33",
+              "12:52",
+              "no",
+              "-"
+            ],
+            [
+              "Brandon Moreno",
+              "13:36",
+              "14:00",
+              "no",
+              "-"
+            ],
+            [
+              "Brian Hatfield",
+              "13:40",
+              "14:14",
+              "no",
+              "-"
+            ],
+            [
+              "Nikko April",
+              "13:52",
+              "14:33",
+              "no",
+              "-"
+            ],
+            [
+              "Robert Silinzy",
+              "14:49",
+              "15:28",
+              "no",
+              "-"
+            ],
+            [
+              "Alphreus Harris",
+              "16:26",
+              "17:15",
+              "no",
+              "-"
+            ],
+            [
+              "Martelvious Jones",
+              "16:54",
+              "17:17",
+              "no",
+              "-"
+            ],
+            [
+              "Corey Reding",
+              "17:12",
+              "17:35",
+              "no",
+              "-"
+            ],
+            [
+              "Mario Conant",
+              "17:36",
+              "18:22",
+              "no",
+              "-"
+            ],
+            [
+              "KC Villadiego",
+              "19:48",
+              "20:28",
+              "no",
+              "-"
+            ]
+          ],
+          "subtitle": "By technician (first call of the day)",
+          "footer": "",
+          "columns": [
+            "Technician",
+            "First Dispatch (Pac)",
+            "First Arrival (Pac)",
+            "Qualified (<8:30)",
+            "On-time"
+          ]
+        }
+      ],
+      "pulledAt": "2026-12-29T11:09:11.0942651Z",
+      "title": "Dispatch & Arrival - Service",
+      "error": null,
+      "id": "dispatch-arrival"
+    },
+    {
+      "error": null,
+      "status": "ok",
+      "title": "Maintenances booked - next 14 days (starting tomorrow)",
+      "notes": [
+        "Window starts TOMORROW (Pacific), not today, and runs 14 days from there. Today is excluded. As of the pull time (forward-looking; not tied to the selected day). Booked appointments. Sections are provisional."
+      ],
+      "tables": [
+        {
+          "rows": [
+            [
+              "SAM Cooling (HVAC)",
+              4
+            ],
+            [
+              "SAM Heating (HVAC)",
+              235
+            ],
+            [
+              "HVAC Semi-Annual Tune-ups",
+              26
+            ],
+            [
+              "Filter Changes",
+              1
+            ],
+            [
+              "Plumbing WH Maintenance (SAM)",
+              77
+            ],
+            [
+              "Plumbing WH Tune-ups",
+              1
+            ],
+            [
+              "Commercial Maintenance",
+              1
+            ]
+          ],
+          "subtitle": "By section (14-day totals)",
+          "footer": "GRAND TOTAL   345",
+          "columns": [
+            "Section",
+            "Visits"
+          ]
+        },
+        {
+          "rows": [
+            [
+              "2026-12-30",
+              45,
+              16,
+              67
+            ],
+            [
+              "2026-12-31",
+              6,
+              2,
+              12
+            ],
+            [
+              "2027-01-01",
+              2,
+              0,
+              2
+            ],
+            [
+              "2027-01-02",
+              11,
+              3,
+              14
+            ],
+            [
+              "2027-01-03",
+              3,
+              1,
+              5
+            ],
+            [
+              "2027-01-04",
+              50,
+              12,
+              65
+            ],
+            [
+              "2027-01-05",
+              22,
+              11,
+              37
+            ],
+            [
+              "2027-01-06",
+              16,
+              8,
+              31
+            ],
+            [
+              "2027-01-07",
+              16,
+              6,
+              24
+            ],
+            [
+              "2027-01-08",
+              27,
+              3,
+              31
+            ],
+            [
+              "2027-01-09",
+              7,
+              0,
+              7
+            ],
+            [
+              "2027-01-10",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-11",
+              18,
+              7,
+              25
+            ],
+            [
+              "2027-01-12",
+              16,
+              8,
+              25
+            ]
+          ],
+          "subtitle": "By day (dead space)",
+          "footer": "",
+          "columns": [
+            "Date",
+            "HVAC",
+            "Plumbing",
+            "Total"
+          ]
+        }
+      ],
+      "pulledAt": "2026-12-29T11:09:24.9126376Z",
+      "id": "maint-14d"
+    },
+    {
+      "error": null,
+      "status": "ok",
+      "title": "Club Members Left to Run - Cooling (HVAC)",
+      "notes": [
+        "As of pull time. Active residential SAM members with no completed Cooling maintenance in last 16 months. Customer-level."
+      ],
+      "tables": [
+        {
+          "rows": [
+            [
+              "Active HVAC club members",
+              9735
+            ],
+            [
+              "Ran Cooling in last 16 mo",
+              7087
+            ],
+            [
+              "LEFT TO RUN",
+              "2648  (27.2%)"
+            ]
+          ],
+          "subtitle": "",
+          "footer": "",
+          "columns": [
+            "Metric",
+            "Value"
+          ]
+        }
+      ],
+      "pulledAt": "2026-12-29T11:09:26.7082672Z",
+      "id": "club-members"
+    },
+    {
+      "error": null,
+      "status": "ok",
+      "title": "Call Board - calls scheduled, next 14 days",
+      "notes": [
+        "Count = calls SCHEDULED on the board that day (distinct jobs with a visit that day), minus cancellations. Completing a call does NOT change the count - only a cancellation removes one. HVAC / SILO-ROPPS / Plumbing are mutually exclusive: ROPPS = the ROPP-tagged book (any trade); HVAC / Plumbing = their business-unit calls that are NOT ROPP-tagged.",
+        "Opportunities vs non-opportunities: a call is a NON-opportunity when its job type is one of the configured non-opportunity job types (edit the list in config.json -> callBoard.nonOpportunityJobTypeIds). Non-opportunities are shown but are NOT included in the headline opportunity count.",
+        "HVAC is broken out by business unit: HVAC - Service (333), HVAC - Install - AOR (337), HVAC - Maintenance (342817560), HVAC - Sales NR (370), HVAC - Sales Costco NR (340802904).",
+        "Techs = HVAC + Plumbing technicians scheduled that day (secondary context). As of the pull time, forward-looking; light/weekend days are expected to be thin."
+      ],
+      "tables": [
+        {
+          "rows": [
+            [
+              "2026-12-29",
+              71,
+              2,
+              16,
+              0,
+              31,
+              3,
+              87
+            ],
+            [
+              "2026-12-30",
+              50,
+              1,
+              14,
+              0,
+              20,
+              0,
+              87
+            ],
+            [
+              "2026-12-31",
+              8,
+              0,
+              1,
+              0,
+              5,
+              2,
+              88
+            ],
+            [
+              "2027-01-01",
+              5,
+              0,
+              1,
+              0,
+              2,
+              0,
+              72
+            ],
+            [
+              "2027-01-02",
+              10,
+              1,
+              6,
+              0,
+              3,
+              0,
+              4
+            ],
+            [
+              "2027-01-03",
+              2,
+              0,
+              1,
+              0,
+              1,
+              0,
+              4
+            ],
+            [
+              "2027-01-04",
+              44,
+              0,
+              20,
+              0,
+              16,
+              0,
+              48
+            ],
+            [
+              "2027-01-05",
+              28,
+              0,
+              9,
+              0,
+              17,
+              0,
+              47
+            ],
+            [
+              "2027-01-06",
+              17,
+              0,
+              10,
+              0,
+              10,
+              0,
+              47
+            ],
+            [
+              "2027-01-07",
+              19,
+              0,
+              7,
+              0,
+              9,
+              0,
+              47
+            ],
+            [
+              "2027-01-08",
+              25,
+              0,
+              10,
+              0,
+              4,
+              0,
+              48
+            ],
+            [
+              "2027-01-09",
+              5,
+              0,
+              4,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              "2027-01-10",
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              "2027-01-11",
+              20,
+              0,
+              6,
+              0,
+              11,
+              0,
+              46
+            ]
+          ],
+          "subtitle": "14-day total: 538 opportunities + 9 non-opportunities",
+          "footer": "",
+          "columns": [
+            "Date",
+            "HVAC_opp",
+            "HVAC_non",
+            "ROPPS_opp",
+            "ROPPS_non",
+            "PLMB_opp",
+            "PLMB_non",
+            "Techs"
+          ]
+        },
+        {
+          "rows": [
+            [
+              "2026-12-29",
+              "HVAC:333",
+              "HVAC - Service",
+              3,
+              2,
+              5
+            ],
+            [
+              "2026-12-29",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              11,
+              0,
+              11
+            ],
+            [
+              "2026-12-29",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              55,
+              0,
+              55
+            ],
+            [
+              "2026-12-29",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              2,
+              0,
+              2
+            ],
+            [
+              "2026-12-29",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2026-12-29",
+              "ROPPS",
+              "SILO / ROPPS",
+              16,
+              0,
+              16
+            ],
+            [
+              "2026-12-29",
+              "PLMB",
+              "Plumbing",
+              31,
+              3,
+              34
+            ],
+            [
+              "2026-12-30",
+              "HVAC:333",
+              "HVAC - Service",
+              2,
+              1,
+              3
+            ],
+            [
+              "2026-12-30",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              12,
+              0,
+              12
+            ],
+            [
+              "2026-12-30",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              35,
+              0,
+              35
+            ],
+            [
+              "2026-12-30",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              1,
+              0,
+              1
+            ],
+            [
+              "2026-12-30",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2026-12-30",
+              "ROPPS",
+              "SILO / ROPPS",
+              14,
+              0,
+              14
+            ],
+            [
+              "2026-12-30",
+              "PLMB",
+              "Plumbing",
+              20,
+              0,
+              20
+            ],
+            [
+              "2026-12-31",
+              "HVAC:333",
+              "HVAC - Service",
+              1,
+              0,
+              1
+            ],
+            [
+              "2026-12-31",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              1,
+              0,
+              1
+            ],
+            [
+              "2026-12-31",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              5,
+              0,
+              5
+            ],
+            [
+              "2026-12-31",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              1,
+              0,
+              1
+            ],
+            [
+              "2026-12-31",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2026-12-31",
+              "ROPPS",
+              "SILO / ROPPS",
+              1,
+              0,
+              1
+            ],
+            [
+              "2026-12-31",
+              "PLMB",
+              "Plumbing",
+              5,
+              2,
+              7
+            ],
+            [
+              "2027-01-01",
+              "HVAC:333",
+              "HVAC - Service",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-01",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              4,
+              0,
+              4
+            ],
+            [
+              "2027-01-01",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              1,
+              0,
+              1
+            ],
+            [
+              "2027-01-01",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-01",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-01",
+              "ROPPS",
+              "SILO / ROPPS",
+              1,
+              0,
+              1
+            ],
+            [
+              "2027-01-01",
+              "PLMB",
+              "Plumbing",
+              2,
+              0,
+              2
+            ],
+            [
+              "2027-01-02",
+              "HVAC:333",
+              "HVAC - Service",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-02",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-02",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              6,
+              1,
+              7
+            ],
+            [
+              "2027-01-02",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              4,
+              0,
+              4
+            ],
+            [
+              "2027-01-02",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-02",
+              "ROPPS",
+              "SILO / ROPPS",
+              6,
+              0,
+              6
+            ],
+            [
+              "2027-01-02",
+              "PLMB",
+              "Plumbing",
+              3,
+              0,
+              3
+            ],
+            [
+              "2027-01-03",
+              "HVAC:333",
+              "HVAC - Service",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-03",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-03",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              2,
+              0,
+              2
+            ],
+            [
+              "2027-01-03",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-03",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-03",
+              "ROPPS",
+              "SILO / ROPPS",
+              1,
+              0,
+              1
+            ],
+            [
+              "2027-01-03",
+              "PLMB",
+              "Plumbing",
+              1,
+              0,
+              1
+            ],
+            [
+              "2027-01-04",
+              "HVAC:333",
+              "HVAC - Service",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-04",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              10,
+              0,
+              10
+            ],
+            [
+              "2027-01-04",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              33,
+              0,
+              33
+            ],
+            [
+              "2027-01-04",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              1,
+              0,
+              1
+            ],
+            [
+              "2027-01-04",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-04",
+              "ROPPS",
+              "SILO / ROPPS",
+              20,
+              0,
+              20
+            ],
+            [
+              "2027-01-04",
+              "PLMB",
+              "Plumbing",
+              16,
+              0,
+              16
+            ],
+            [
+              "2027-01-05",
+              "HVAC:333",
+              "HVAC - Service",
+              1,
+              0,
+              1
+            ],
+            [
+              "2027-01-05",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              11,
+              0,
+              11
+            ],
+            [
+              "2027-01-05",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              15,
+              0,
+              15
+            ],
+            [
+              "2027-01-05",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              1,
+              0,
+              1
+            ],
+            [
+              "2027-01-05",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-05",
+              "ROPPS",
+              "SILO / ROPPS",
+              9,
+              0,
+              9
+            ],
+            [
+              "2027-01-05",
+              "PLMB",
+              "Plumbing",
+              17,
+              0,
+              17
+            ],
+            [
+              "2027-01-06",
+              "HVAC:333",
+              "HVAC - Service",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-06",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              6,
+              0,
+              6
+            ],
+            [
+              "2027-01-06",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              8,
+              0,
+              8
+            ],
+            [
+              "2027-01-06",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              3,
+              0,
+              3
+            ],
+            [
+              "2027-01-06",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-06",
+              "ROPPS",
+              "SILO / ROPPS",
+              10,
+              0,
+              10
+            ],
+            [
+              "2027-01-06",
+              "PLMB",
+              "Plumbing",
+              10,
+              0,
+              10
+            ],
+            [
+              "2027-01-07",
+              "HVAC:333",
+              "HVAC - Service",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-07",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              7,
+              0,
+              7
+            ],
+            [
+              "2027-01-07",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              12,
+              0,
+              12
+            ],
+            [
+              "2027-01-07",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-07",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-07",
+              "ROPPS",
+              "SILO / ROPPS",
+              7,
+              0,
+              7
+            ],
+            [
+              "2027-01-07",
+              "PLMB",
+              "Plumbing",
+              9,
+              0,
+              9
+            ],
+            [
+              "2027-01-08",
+              "HVAC:333",
+              "HVAC - Service",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-08",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              6,
+              0,
+              6
+            ],
+            [
+              "2027-01-08",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              19,
+              0,
+              19
+            ],
+            [
+              "2027-01-08",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-08",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-08",
+              "ROPPS",
+              "SILO / ROPPS",
+              10,
+              0,
+              10
+            ],
+            [
+              "2027-01-08",
+              "PLMB",
+              "Plumbing",
+              4,
+              0,
+              4
+            ],
+            [
+              "2027-01-09",
+              "HVAC:333",
+              "HVAC - Service",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-09",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              1,
+              0,
+              1
+            ],
+            [
+              "2027-01-09",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              3,
+              0,
+              3
+            ],
+            [
+              "2027-01-09",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              1,
+              0,
+              1
+            ],
+            [
+              "2027-01-09",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-09",
+              "ROPPS",
+              "SILO / ROPPS",
+              4,
+              0,
+              4
+            ],
+            [
+              "2027-01-09",
+              "PLMB",
+              "Plumbing",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-10",
+              "HVAC:333",
+              "HVAC - Service",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-10",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-10",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-10",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-10",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-10",
+              "ROPPS",
+              "SILO / ROPPS",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-10",
+              "PLMB",
+              "Plumbing",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-11",
+              "HVAC:333",
+              "HVAC - Service",
+              1,
+              0,
+              1
+            ],
+            [
+              "2027-01-11",
+              "HVAC:337",
+              "HVAC - Install - AOR",
+              7,
+              0,
+              7
+            ],
+            [
+              "2027-01-11",
+              "HVAC:342817560",
+              "HVAC - Maintenance",
+              12,
+              0,
+              12
+            ],
+            [
+              "2027-01-11",
+              "HVAC:370",
+              "HVAC - Sales (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-11",
+              "HVAC:340802904",
+              "HVAC - Sales Costco (NR)",
+              0,
+              0,
+              0
+            ],
+            [
+              "2027-01-11",
+              "ROPPS",
+              "SILO / ROPPS",
+              6,
+              0,
+              6
+            ],
+            [
+              "2027-01-11",
+              "PLMB",
+              "Plumbing",
+              11,
+              0,
+              11
+            ]
+          ],
+          "subtitle": "Per-business-unit breakdown (opportunities vs non-opportunities)",
+          "footer": "",
+          "columns": [
+            "Date",
+            "Line",
+            "Label",
+            "Opp",
+            "Non",
+            "Total"
+          ]
+        }
+      ],
+      "pulledAt": "2026-12-29T11:09:45.7752845Z",
+      "id": "call-board"
+    },
+    {
+      "error": null,
+      "status": "ok",
+      "title": "Booking Rate by Source - last 30 days",
+      "notes": [
+        "Booked = lead has a booking (bookingId). Converted (last column) = lead became a job. Period: last 30 days.",
+        "AVOCA CAVEAT: this row is leads ATTRIBUTED TO AVOCA CAMPAIGNS in ServiceTitan and their booked rate. It is NOT Avoca's call-handling booking rate (answered vs booked) - that lives in Avoca and is not reachable here. Different metric; do not confuse.",
+        "Source = marketing campaign category/name. Schedule Pro is largely self-serve online booking, so its rate reads high by nature. Other = leads not mapped to a named source."
+      ],
+      "tables": [
+        {
+          "rows": [
+            [
+              "Angi",
+              0,
+              0,
+              "-",
+              0
+            ],
+            [
+              "Avoca",
+              6,
+              0,
+              "0%",
+              2
+            ],
+            [
+              "Yelp",
+              0,
+              0,
+              "-",
+              0
+            ],
+            [
+              "LSA",
+              0,
+              0,
+              "-",
+              0
+            ],
+            [
+              "Schedule Pro",
+              0,
+              0,
+              "-",
+              0
+            ],
+            [
+              "Costco",
+              0,
+              0,
+              "-",
+              0
+            ],
+            [
+              "SEO",
+              0,
+              0,
+              "-",
+              0
+            ],
+            [
+              "Main Line Number",
+              0,
+              0,
+              "-",
+              0
+            ],
+            [
+              "Google PPC",
+              0,
+              0,
+              "-",
+              0
+            ],
+            [
+              "Texting",
+              0,
+              0,
+              "-",
+              0
+            ],
+            [
+              "Outbound",
+              0,
+              0,
+              "-",
+              0
+            ],
+            [
+              "Google Business Profile",
+              0,
+              0,
+              "-",
+              0
+            ],
+            [
+              "Other",
+              410,
+              282,
+              "69%",
+              59
+            ]
+          ],
+          "subtitle": "",
+          "footer": "",
+          "columns": [
+            "Source",
+            "Leads",
+            "Booked",
+            "Rate",
+            "Converted"
+          ]
+        }
+      ],
+      "pulledAt": "2026-12-29T11:09:50.2014740Z",
+      "id": "booking-source"
+    },
+    {
+      "error": null,
+      "status": "ok",
+      "title": "Revenue - Plumbing (billed, pre-tax)",
+      "notes": [
+        "Revenue = each invoice's pre-tax subTotal, summed by the invoice date. BILLED / invoiced, NOT collected. Tax excluded.",
+        "Discounts, refunds and credits are included as-is - they appear naturally as negative-dollar invoices; nothing is stripped out.",
+        "Plumbing = Service + Maintenance + Drains + Install. Day boundaries are plain UTC calendar dates (the invoice date), not Pacific.",
+        "This month and last month are fully recomputed on every refresh (so backdated corrections update them); any older month is frozen after its first computation.",
+        "CAVEAT - NOT FINAL: Today, this month's MTD, and YTD are PARTIAL. Invoices keep posting, so these figures will keep rising through the day and month."
+      ],
+      "tables": [
+        {
+          "rows": [
+            [
+              "Today (Dec 28)",
+              "$17,794.34"
+            ],
+            [
+              "Month to date (Dec 1 - Dec 28)",
+              "$842,186.06"
+            ],
+            [
+              "Year to date (Jan 1 - Dec 28)",
+              "$11,992,487.06"
+            ]
+          ],
+          "subtitle": "Plumbing revenue",
+          "footer": "",
+          "columns": [
+            "Period",
+            "Revenue"
+          ]
+        },
+        {
+          "rows": [
+            [
+              "Service",
+              "$1,078.34",
+              "$53,059.01",
+              "$729,546.55"
+            ],
+            [
+              "Maintenance",
+              "$247.00",
+              "$13,852.82",
+              "$247,925.28"
+            ],
+            [
+              "Drains",
+              "$235.00",
+              "$3,768.40",
+              "$261,809.57"
+            ],
+            [
+              "Install",
+              "$16,234.00",
+              "$771,505.83",
+              "$10,753,205.66"
+            ]
+          ],
+          "subtitle": "By business unit",
+          "footer": "PLUMBING TOTAL   Today $17,794.34    MTD $842,186.06    YTD $11,992,487.06",
+          "columns": [
+            "Business Unit",
+            "Today",
+            "MTD",
+            "YTD"
+          ]
+        }
+      ],
+      "pulledAt": "2026-12-29T11:09:50.6748083Z",
+      "id": "revenue"
+    },
+    {
+      "error": null,
+      "status": "ok",
+      "title": "Revenue - SILO (sold/signed, pre-tax)",
+      "notes": [
+        "SILO revenue = the SOLD / signed estimate subtotal (PRE-TAX) on turnover (TGL) jobs, credited to the TURNOVER-CALL DAY (the day the TGL job was created). Sold-only: a turnover with nothing sold contributes $0.",
+        "Turnover (TGL) jobs only. Day boundaries are Pacific - the ServiceTitan report filters each period by the tenant's (Pacific) calendar day server-side.",
+        "NOT FINAL / RETROACTIVE BY DESIGN: an estimate sold later adds to its earlier turnover day, so Today, MTD and YTD can still rise. The full year is recomputed every refresh; this block is never frozen."
+      ],
+      "tables": [
+        {
+          "rows": [
+            [
+              "Today (Dec 28)",
+              "$82,855.77"
+            ],
+            [
+              "Month to date (Dec 1 - Dec 28)",
+              "$1,168,946.66"
+            ],
+            [
+              "Year to date (Jan 1 - Dec 28)",
+              "$29,926,673.37"
+            ]
+          ],
+          "subtitle": "SILO revenue",
+          "footer": "",
+          "columns": [
+            "Period",
+            "Revenue"
+          ]
+        }
+      ],
+      "pulledAt": "2026-12-29T11:10:11.9174346Z",
+      "id": "silo-revenue"
+    },
+    {
+      "error": null,
+      "status": "ok",
+      "title": "Revenue - HVAC Sales (sold/signed, pre-tax)",
+      "notes": [
+        "HVAC Sales SOLD = the pre-tax subtotal of SOLD estimates on the two HVAC Sales units (Sales NR + Sales Costco NR), credited to the day the deal closed (the estimate's sold date). What the sales team SOLD - open / unsold estimates are excluded.",
+        "This is SOLD value, NOT billed: HVAC sales dollars are invoiced later under Install, so a billed \"Sales\" figure reads near-zero and is misleading. This figure is the sales team's signed business.",
+        "Distinct from Plumbing (billed invoices) and SILO (turnover sold value). Day boundaries are Pacific; the sold-date window is applied server-side so the figure is identical on any host timezone.",
+        "NOT FINAL - Today, MTD and YTD are partial and keep rising as more estimates are sold; an estimate sold later lands on its own sold day. Recomputed every refresh; never frozen."
+      ],
+      "tables": [
+        {
+          "rows": [
+            [
+              "Today (Dec 28)",
+              "$82,855.77"
+            ],
+            [
+              "Month to date (Dec 1 - Dec 28)",
+              "$1,785,465.91"
+            ],
+            [
+              "Year to date (Jan 1 - Dec 28)",
+              "$39,027,757.82"
+            ]
+          ],
+          "subtitle": "HVAC Sales sold revenue",
+          "footer": "",
+          "columns": [
+            "Period",
+            "Sold"
+          ]
+        },
+        {
+          "rows": [
+            [
+              "Sales NR",
+              "$58,355.77",
+              "$1,657,083.48",
+              "$34,156,736.05"
+            ],
+            [
+              "Sales Costco NR",
+              "$24,500.00",
+              "$128,382.43",
+              "$4,871,021.77"
+            ]
+          ],
+          "subtitle": "By business unit",
+          "footer": "HVAC SALES TOTAL   Today $82,855.77    MTD $1,785,465.91    YTD $39,027,757.82",
+          "columns": [
+            "Business Unit",
+            "Today",
+            "MTD",
+            "YTD"
+          ]
+        }
+      ],
+      "pulledAt": "2026-12-29T11:13:26.9300942Z",
+      "id": "hvac-sales-sold"
+    }
+  ],
+  "generatedAt": "2026-12-29T11:13:51.9984702Z",
+  "date": "2026-12-28",
+  "isToday": false
+}
